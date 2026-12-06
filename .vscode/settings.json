@@ -1,0 +1,6 @@
+{
+  // Live Server kann TypeScript/JSX nicht ausführen.
+  // Er zeigt deshalb den fertigen Build aus dist/ an – vorher "npm run build" ausführen.
+  // Für die Entwicklung mit Hot Reload stattdessen "npm run dev" nutzen.
+  "liveServer.settings.root": "/dist"
+}
